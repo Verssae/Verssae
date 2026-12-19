@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Hansae Ju's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 53, Total Commits  : 2853, Total PRs: 161, Total Issues: 48, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 53, Total Commits  : 2859, Total PRs: 161, Total Issues: 48, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 84.14329137671844;
+        stroke-dashoffset: 84.11922980645396;
       }
     }
   
